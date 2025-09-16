@@ -4,22 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cdeebe6c-ab34-4f5a-b4f8-02390685081c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LibraryApp.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/libreria.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/interactor/ConsoleInteractor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model/Book.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model/Library.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model/Magazine.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model/Publication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/FileUtils.java" afterDir="false" />
-    </list>
+    <list default="true" id="cdeebe6c-ab34-4f5a-b4f8-02390685081c" name="Changes" comment="addProyect" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,6 +21,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/agb4455/initialEvAcessoADatos.git",
+    "accountId": "f780d732-7bed-46db-912b-f9688cfd1c60"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 0
 }]]></component>
@@ -79,7 +70,20 @@
       <option name="presentableId" value="Default" />
       <updated>1758060691667</updated>
     </task>
+    <task id="LOCAL-00001" summary="addProyect">
+      <option name="closed" value="true" />
+      <created>1758066728709</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758066728709</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="addProyect" />
+    <option name="LAST_COMMIT_MESSAGE" value="addProyect" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
