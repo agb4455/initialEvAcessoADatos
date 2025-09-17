@@ -43,4 +43,9 @@ public class Publication implements Serializable {
     public void setYear(int year) {
         this.year = year;
     }
+
+    @Override
+    public String toString(){
+        return getName() + " - " + getYear() + " - " + getDescription();
+    }
 }

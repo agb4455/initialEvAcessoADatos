@@ -122,6 +122,7 @@ public class ConsoleInteractor {
      */
     public void viewAllPublications(){
         List<Publication> publications = lb.listAll();
+        System.out.println("Tipo - nombre - año - descripcion");
         for (Publication p : publications){
             System.out.println(p.toString());
         }
@@ -134,6 +135,7 @@ public class ConsoleInteractor {
         System.out.println("Inserte el fragmento del texto para filtrar");
         String fname = sc.nextLine();
         List <Publication> publications = lb.searchByTitle(fname);
+        System.out.println("Tipo - nombre - año - descripcion");
         for(Publication p : publications){
             System.out.println(p.toString());
         }
